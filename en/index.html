@@ -17,7 +17,7 @@
 </header>
 <main>
 <h1>Silver &amp; Gold Tracker Privacy Policy</h1>
-<p><strong>In force since 22 December 2026. Updated on 26 December 2026.</strong></p>
+<p><strong>In force since 22 December 2026. Updated on 28 December 2026.</strong></p>
 <p>This policy explains what data the <strong>Silver &amp; Gold Tracker</strong> Android app processes, why, for how long, and how to have it deleted. The French version of this policy is the reference version.</p>
 <h2 id="in-short">1. In short</h2>
 <ul>
@@ -39,6 +39,7 @@
 <li>the copy of your alarms;</li>
 <li>your phone’s technical identifier and a randomly generated secret, which let the app identify itself to our server;</li>
 <li>the Firebase installation ID (section 3.3), kept by the Google component, together with its hash and the date on which the app sent it to our server;</li>
+<li>the list of days on which the app has run, kept by the Google component (section 3.3);</li>
 <li>what the app has received from our server so that it can display without waiting, such as the latest prices.</li>
 </ul>
 <p>This data is not backed up to Google’s cloud. If you change phones, Android’s transfer feature (from Android 12) can copy your alarms and settings directly from the old phone to the new one.</p>
@@ -88,8 +89,10 @@
 <p>Alerts reach you through Firebase Cloud Messaging, a Google service. For this purpose, once notifications are allowed for the app, the Google component built into the app creates and sends to Google:</p>
 <ul>
 <li>a Firebase installation ID, specific to this installation of the app. According to Google, it does not uniquely identify a person or a device;</li>
-<li>technical information about the app, such as its version.</li>
+<li>technical information: the app’s name and version, the versions of the Google components it contains, the Android version, the device’s brand, model and type, and the store the app came from, such as Google Play;</li>
+<li>the days on which the app has run since the previous transmission, 30 at most.</li>
 </ul>
+<p>According to Google, the technical information is used to measure the adoption of its platforms and versions, and is never linked to a user or device identifier. The page where Google describes it gives no retention period and does not mention the days on which the app has run. Like any online service, Google also receives the IP address of your connection each time this is sent.</p>
 <p>The app also sends this ID to the relay, which uses it to tell Google which phone an alert is for.</p>
 <p>From Android 13, the app asks for permission to show notifications when you create your first alarm; if you refuse, no ID is created or sent. On older versions, Android grants this permission automatically: the ID is created as soon as you go past the welcome screen. If you withdraw the permission later, the ID already sent stays with Google and on the relay until you use “Delete my data”, or until the automatic erasure described in section 7.</p>
 <p>When an alarm is triggered, the relay hands Google the content of the alert: the alarm identifier, the metal, the currency, the threshold, the observed price and its time. If your phone is switched off or offline, Google keeps the alert for 24 hours at most, then drops it.</p>
@@ -98,7 +101,7 @@
 <p>For each purchase, Google gives us an order number, the date, the price paid, the taxes and the currency, the buyer’s country and sometimes their region and postal code, and the model of the device used for the purchase. We use this to keep our accounts, meet our tax obligations and handle refund requests.</p>
 <p>This information is not linked to the data in section 3.2: our server does not know which order corresponds to which phone. If you write to us about a purchase, we find the order from the order number or from the email address of the Google account used for the purchase, which you give us.</p>
 <h3 id="what-we-do-not-collect">3.5 What we do not collect</h3>
-<p>Name, email address, phone number, location, contacts, photos, files, advertising ID, browsing data, payment method details. The app contains no advertising, usage statistics or tracking tool.</p>
+<p>Name, email address, phone number, location, contacts, photos, files, advertising ID, browsing data, payment method details. The app contains no advertising, usage statistics or tracking tool. However, the Google component that handles notifications sends Google the information described in section 3.3.</p>
 <p>The prices shown come from a market data provider. It is our relay that queries it: this provider receives no information about you or your phone.</p>
 <h2 id="why-we-process-this-data-and-on-what-basis">4. Why we process this data, and on what basis</h2>
 <table>
@@ -209,7 +212,7 @@
 <p><a id="deletion"></a></p>
 <h2 id="deleting-your-data">8. Deleting your data</h2>
 <p><strong>From the app.</strong> Open Settings, then “Delete my data”, and confirm. The relay immediately erases your phone, its Firebase installation ID, all your alarms and any alerts being sent: nothing that designates your phone remains there. Only the relay’s backup copies keep a trace, for 7 days at most (section 7).</p>
-<p>The app then erases everything it keeps on your phone: your alarms, the phone’s identifier and secret, the latest prices received and your settings. It also asks Google to delete the Firebase installation ID. The app stays installed and starts afresh: if you use it again, your phone is registered under a new identifier.</p>
+<p>The app then erases everything it keeps on your phone: your alarms, the phone’s identifier and secret, the latest prices received and your settings. It also asks Google to delete the Firebase installation ID. The app stays installed and starts afresh: if you use it again, your phone is registered under a new identifier. Only the list of days on which the app has run (section 3.1) may remain on the phone; it disappears if you uninstall the app.</p>
 <p>If the relay does not respond, for example during its downtime, nothing is erased and the app tells you so: simply try again later.</p>
 <p><strong>Purchase data.</strong> “Delete my data” does not affect the purchase data described in section 3.4, which the law requires us to keep for ten years. It is linked neither to your phone nor to your alarms.</p>
 <p><strong>Without the app.</strong> Write to <strong>info@southmaven.com</strong> and give your phone’s identifier, shown on the app’s Settings screen. If you no longer have the app, we cannot find your data, since we do not know who you are: it is then erased automatically within the period given in section 7.</p>
