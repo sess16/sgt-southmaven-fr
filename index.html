@@ -17,7 +17,7 @@
 </header>
 <main>
 <h1>Politique de confidentialité de Silver &amp; Gold Tracker</h1>
-<p><strong>En vigueur depuis le 22 décembre 2026. Mise à jour le 26 décembre 2026.</strong></p>
+<p><strong>En vigueur depuis le 22 décembre 2026. Mise à jour le 28 décembre 2026.</strong></p>
 <p>Cette politique explique quelles données l’application Android <strong>Silver &amp; Gold Tracker</strong> traite, pourquoi, pendant combien de temps, et comment les faire supprimer.</p>
 <h2 id="lessentiel">1. L’essentiel</h2>
 <ul>
@@ -39,6 +39,7 @@
 <li>la copie de vos alarmes ;</li>
 <li>l’identifiant technique de votre téléphone et un secret tiré au hasard, qui permettent à l’application de se faire reconnaître de notre serveur ;</li>
 <li>l’identifiant d’installation Firebase (section 3.3), gardé par le composant de Google, ainsi que son empreinte et la date à laquelle l’application l’a transmis à notre serveur ;</li>
+<li>la liste des jours où l’application a fonctionné, tenue par le composant de Google (section 3.3) ;</li>
 <li>ce que l’application a reçu de notre serveur pour s’afficher sans attendre, par exemple les derniers prix.</li>
 </ul>
 <p>Ces données ne sont pas sauvegardées dans le nuage de Google. Si vous changez de téléphone, la fonction de transfert d’Android (à partir d’Android 12) peut copier vos alarmes et vos réglages directement de l’ancien téléphone vers le nouveau.</p>
@@ -88,8 +89,10 @@
 <p>Les alertes vous parviennent par Firebase Cloud Messaging, un service de Google. Pour cela, une fois les notifications autorisées pour l’application, le composant de Google intégré à l’application crée et transmet à Google :</p>
 <ul>
 <li>un identifiant d’installation Firebase, propre à cette installation de l’application. Selon Google, il n’identifie de façon unique ni une personne ni un appareil ;</li>
-<li>des informations techniques sur l’application, comme sa version.</li>
+<li>des informations techniques : le nom et la version de l’application, la version des composants de Google qu’elle contient, la version d’Android, la marque, le modèle et le type de l’appareil, et le magasin d’où vient l’application, par exemple Google Play ;</li>
+<li>les jours où l’application a fonctionné depuis l’envoi précédent, 30 au plus.</li>
 </ul>
+<p>Selon Google, les informations techniques servent à mesurer l’adoption de ses plateformes et de ses versions, et ne sont jamais reliées à un identifiant d’utilisateur ou d’appareil. La page où Google les décrit n’indique pas de durée de conservation et ne mentionne pas les jours où l’application a fonctionné. Comme tout service en ligne, Google reçoit aussi l’adresse IP de votre connexion à chacun de ces envois.</p>
 <p>L’application transmet aussi cet identifiant au relais, qui s’en sert pour indiquer à Google à quel téléphone remettre une alerte.</p>
 <p>À partir d’Android 13, l’application vous demande l’autorisation d’afficher des notifications quand vous créez votre première alarme ; si vous refusez, aucun identifiant n’est créé ni transmis. Sur les versions plus anciennes, Android accorde cette autorisation d’office : l’identifiant est créé dès que vous passez l’écran d’accueil. Si vous retirez l’autorisation plus tard, l’identifiant déjà transmis reste chez Google et sur le relais jusqu’à ce que vous utilisiez « Supprimer mes données », ou jusqu’à l’effacement automatique prévu à la section 7.</p>
 <p>Quand une alarme se déclenche, le relais remet à Google le contenu de l’alerte : l’identifiant de l’alarme, le métal, la devise, le seuil, le prix constaté et son heure. Si votre téléphone est éteint ou hors réseau, Google garde l’alerte 24 heures au plus, puis l’abandonne.</p>
@@ -98,7 +101,7 @@
 <p>Pour chaque achat, Google nous communique un numéro de commande, la date, le prix payé, les taxes et la devise, le pays de l’acheteur et parfois sa région et son code postal, ainsi que le modèle de l’appareil utilisé pour l’achat. Nous nous en servons pour tenir notre comptabilité, remplir nos obligations fiscales et traiter les demandes de remboursement.</p>
 <p>Ces informations ne sont pas reliées aux données de la section 3.2 : notre serveur ne sait pas à quelle commande correspond un téléphone. Si vous nous écrivez au sujet d’un achat, nous retrouvons la commande grâce au numéro de commande ou à l’adresse électronique du compte Google utilisé pour l’achat, que vous nous indiquez.</p>
 <h3 id="ce-que-nous-ne-collectons-pas">3.5 Ce que nous ne collectons pas</h3>
-<p>Nom, adresse électronique, numéro de téléphone, position géographique, contacts, photos, fichiers, identifiant publicitaire, données de navigation, données de votre moyen de paiement. L’application ne contient aucun outil de publicité, de statistiques d’usage ou de suivi.</p>
+<p>Nom, adresse électronique, numéro de téléphone, position géographique, contacts, photos, fichiers, identifiant publicitaire, données de navigation, données de votre moyen de paiement. L’application ne contient aucun outil de publicité, de statistiques d’usage ou de suivi. Le composant de Google qui gère les notifications transmet toutefois à Google les informations décrites à la section 3.3.</p>
 <p>Les prix affichés viennent d’un fournisseur de données de marché. C’est notre relais qui l’interroge : ce fournisseur ne reçoit aucune information sur vous ni sur votre téléphone.</p>
 <h2 id="pourquoi-nous-traitons-ces-données-et-sur-quelle-base">4. Pourquoi nous traitons ces données, et sur quelle base</h2>
 <table>
@@ -209,7 +212,7 @@
 <p><a id="suppression"></a></p>
 <h2 id="supprimer-vos-données">8. Supprimer vos données</h2>
 <p><strong>Depuis l’application.</strong> Ouvrez Réglages, puis « Supprimer mes données », et confirmez. Le relais efface aussitôt votre téléphone, son identifiant d’installation Firebase, toutes vos alarmes et les alertes en cours d’envoi : il n’y reste rien qui désigne votre téléphone. Seules les copies de sauvegarde du relais en gardent une trace, pendant 7 jours au plus (section 7).</p>
-<p>L’application efface ensuite tout ce qu’elle garde sur votre téléphone : vos alarmes, l’identifiant et le secret du téléphone, les derniers prix reçus et vos réglages. Elle demande aussi à Google de supprimer l’identifiant d’installation Firebase. L’application reste installée et repart à neuf : si vous l’utilisez de nouveau, votre téléphone est enregistré sous un nouvel identifiant.</p>
+<p>L’application efface ensuite tout ce qu’elle garde sur votre téléphone : vos alarmes, l’identifiant et le secret du téléphone, les derniers prix reçus et vos réglages. Elle demande aussi à Google de supprimer l’identifiant d’installation Firebase. L’application reste installée et repart à neuf : si vous l’utilisez de nouveau, votre téléphone est enregistré sous un nouvel identifiant. Seule la liste des jours où l’application a fonctionné (section 3.1) peut rester sur le téléphone ; elle disparaît si vous désinstallez l’application.</p>
 <p>Si le relais ne répond pas, par exemple pendant ses heures d’arrêt, rien n’est effacé et l’application vous le dit : il suffit de réessayer plus tard.</p>
 <p><strong>Données d’achat.</strong> « Supprimer mes données » ne touche pas aux données d’achat de la section 3.4, que la loi nous impose de garder dix ans. Elles ne sont reliées ni à votre téléphone ni à vos alarmes.</p>
 <p><strong>Sans l’application.</strong> Écrivez à <strong>info@southmaven.com</strong> en indiquant l’identifiant de votre téléphone, affiché dans l’écran Réglages de l’application. Si vous n’avez plus l’application, nous ne pouvons pas retrouver vos données, puisque nous ne savons pas qui vous êtes : elles sont alors effacées automatiquement dans le délai indiqué à la section 7.</p>
