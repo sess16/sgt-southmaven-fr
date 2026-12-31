@@ -17,7 +17,7 @@
 </header>
 <main>
 <h1>Politique de confidentialité de Silver &amp; Gold Tracker</h1>
-<p><strong>En vigueur depuis le 22 décembre 2026. Mise à jour le 28 décembre 2026.</strong></p>
+<p><strong>En vigueur depuis le 22 décembre 2026. Mise à jour le <mark>[À COMPLÉTER : jour de sortie de la version 1.1.0]</mark>.</strong></p>
 <p>Cette politique explique quelles données l’application Android <strong>Silver &amp; Gold Tracker</strong> traite, pourquoi, pendant combien de temps, et comment les faire supprimer.</p>
 <h2 id="lessentiel">1. L’essentiel</h2>
 <ul>
@@ -84,6 +84,7 @@
 </tbody>
 </table>
 <p>Ces données ne portent pas votre nom. Elles sont rattachées à un identifiant technique : ce sont des données pseudonymes, que le RGPD protège comme des données personnelles.</p>
+<p><strong>Widget.</strong> Si vous posez le widget sur votre écran d’accueil, l’application appelle aussi le relais sans que vous l’ouvriez : après chaque relevé des prix, et de nouveau plus tard si le relais n’a pas répondu. Elle ne lui transmet rien de plus que lorsque vous l’ouvrez. Ces appels s’arrêtent quand vous retirez le widget ou utilisez « Supprimer mes données ».</p>
 <p><strong>Adresse IP.</strong> Comme tout service en ligne, le relais reçoit l’adresse IP de votre connexion à chaque appel. Il la garde en mémoire une minute environ, pour limiter le nombre d’appels et se protéger des abus. Il ne l’écrit ni dans sa base de données ni dans son propre journal. Le serveur web placé devant le relais ne tient aucun journal des appels réussis. Il tient un journal d’erreurs, commun à tout le serveur : si un appel échoue à son niveau, par exemple pendant une mise à jour du relais, il peut y écrire la date, votre adresse IP et l’adresse appelée.</p>
 <h3 id="les-données-traitées-par-google-pour-les-notifications">3.3 Les données traitées par Google pour les notifications</h3>
 <p>Les alertes vous parviennent par Firebase Cloud Messaging, un service de Google. Pour cela, une fois les notifications autorisées pour l’application, le composant de Google intégré à l’application crée et transmet à Google :</p>
@@ -172,7 +173,7 @@
 <tbody>
 <tr class="odd">
 <td>Identifiant technique, empreinte du secret, identifiant d’installation Firebase, dates, alarmes</td>
-<td>Tant que vous utilisez l’application. Elles sont effacées tout de suite si vous utilisez « Supprimer mes données ». Sinon, elles sont effacées automatiquement quand votre téléphone est resté 270 jours sans contacter le relais, ou plus tôt si Google nous signale que l’application n’est plus installée.</td>
+<td>Tant que vous utilisez l’application. Elles sont effacées tout de suite si vous utilisez « Supprimer mes données ». Sinon, elles sont effacées automatiquement quand votre téléphone est resté 270 jours sans contacter le relais, ou plus tôt si Google nous signale que l’application n’est plus installée. Un widget posé sur l’écran d’accueil contacte le relais après chaque relevé des prix : tant qu’il reste posé, ces 270 jours ne commencent pas, même si vous n’ouvrez plus l’application.</td>
 </tr>
 <tr class="even">
 <td>Une alarme que vous supprimez</td>
@@ -233,7 +234,7 @@
 </ul>
 <h2 id="autorisations-demandées-par-lapplication">11. Autorisations demandées par l’application</h2>
 <p>L’application vous demande une seule autorisation : afficher des notifications (à partir d’Android 13). Vous pouvez la refuser ou la retirer à tout moment dans les réglages d’Android.</p>
-<p>Elle utilise aussi quatre autorisations qu’Android accorde sans vous le demander : accéder à Internet, pour joindre notre serveur ; connaître l’état de la connexion réseau, recevoir les messages de Firebase Cloud Messaging et garder le téléphone éveillé le temps de traiter une alerte, toutes trois nécessaires à la réception des alertes.</p>
+<p>Elle utilise aussi cinq autorisations qu’Android accorde sans vous le demander : accéder à Internet, pour joindre notre serveur ; recevoir les messages de Firebase Cloud Messaging, pour les alertes ; connaître l’état de la connexion réseau et garder le téléphone éveillé le temps d’un traitement, pour recevoir les alertes et mettre à jour le widget ; être prévenue du redémarrage du téléphone, pour reprendre la mise à jour du widget.</p>
 <h2 id="mineurs">12. Mineurs</h2>
 <p>Silver &amp; Gold Tracker s’adresse aux adultes, âgés de 18 ans et plus. Elle n’est pas destinée aux mineurs. Comme l’application fonctionne sans compte, nous ne connaissons pas l’âge de ses utilisateurs.</p>
 <h2 id="modifications-de-cette-politique">13. Modifications de cette politique</h2>

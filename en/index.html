@@ -17,7 +17,7 @@
 </header>
 <main>
 <h1>Silver &amp; Gold Tracker Privacy Policy</h1>
-<p><strong>In force since 22 December 2026. Updated on 28 December 2026.</strong></p>
+<p><strong>In force since 22 December 2026. Updated on <mark>[TO BE COMPLETED: release day of version 1.1.0]</mark>.</strong></p>
 <p>This policy explains what data the <strong>Silver &amp; Gold Tracker</strong> Android app processes, why, for how long, and how to have it deleted. The French version of this policy is the reference version.</p>
 <h2 id="in-short">1. In short</h2>
 <ul>
@@ -84,6 +84,7 @@
 </tbody>
 </table>
 <p>This data does not carry your name. It is linked to a technical identifier: it is pseudonymous data, which the GDPR protects as personal data.</p>
+<p><strong>Widget.</strong> If you place the widget on your home screen, the app also calls the relay without you opening it: after each price reading, and again later if the relay did not respond. It sends the relay nothing more than when you open the app. These calls stop when you remove the widget or use “Delete my data”.</p>
 <p><strong>IP address.</strong> Like any online service, the relay receives the IP address of your connection with each call. It keeps it in memory for about one minute, to limit the number of calls and to protect itself against abuse. It writes it neither to its database nor to its own log. The web server placed in front of the relay keeps no log of successful calls. It keeps an error log, shared by the whole server: if a call fails at its level, for example while the relay is being updated, it may record the date, your IP address and the address that was called.</p>
 <h3 id="data-processed-by-google-for-notifications">3.3 Data processed by Google for notifications</h3>
 <p>Alerts reach you through Firebase Cloud Messaging, a Google service. For this purpose, once notifications are allowed for the app, the Google component built into the app creates and sends to Google:</p>
@@ -172,7 +173,7 @@
 <tbody>
 <tr class="odd">
 <td>Technical identifier, hash of the secret, Firebase installation ID, dates, alarms</td>
-<td>As long as you use the app. They are erased immediately if you use “Delete my data”. Otherwise, they are erased automatically once your phone has gone 270 days without contacting the relay, or earlier if Google tells us that the app is no longer installed.</td>
+<td>As long as you use the app. They are erased immediately if you use “Delete my data”. Otherwise, they are erased automatically once your phone has gone 270 days without contacting the relay, or earlier if Google tells us that the app is no longer installed. A widget on your home screen contacts the relay after each price reading: as long as it stays there, these 270 days do not start, even if you no longer open the app.</td>
 </tr>
 <tr class="even">
 <td>An alarm you delete</td>
@@ -233,7 +234,7 @@
 </ul>
 <h2 id="permissions-requested-by-the-app">11. Permissions requested by the app</h2>
 <p>The app asks you for a single permission: showing notifications (from Android 13). You can refuse it or withdraw it at any time in Android’s settings.</p>
-<p>It also uses four permissions that Android grants without asking you: accessing the Internet, to reach our server; and viewing the state of the network connection, receiving Firebase Cloud Messaging messages and keeping the phone awake while an alert is processed, all three needed to receive alerts.</p>
+<p>It also uses five permissions that Android grants without asking you: accessing the Internet, to reach our server; receiving Firebase Cloud Messaging messages, for alerts; viewing the state of the network connection and keeping the phone awake while a task is processed, to receive alerts and update the widget; and being told when the phone restarts, to resume updating the widget.</p>
 <h2 id="minors">12. Minors</h2>
 <p>Silver &amp; Gold Tracker is intended for adults aged 18 and over. It is not intended for minors. Because the app works without an account, we do not know the age of its users.</p>
 <h2 id="changes-to-this-policy">13. Changes to this policy</h2>
